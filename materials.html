@@ -3,22 +3,40 @@
 <meta name="theme-color" content="#0b2d6b"><link rel="icon" href="images/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css"></head><body><div id="bar"></div>
+<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/effects.css"></head><body><div id="bar"></div>
 <header><div class="wrap nav"><a href="index.html" data-nl="1"><img src="images/logo.jpg" alt="Mwananchi Supplies Limited"></a>
-<button id="mb" aria-label="Menu">&#9776;</button><nav><a href="index.html">Home</a><a href="materials.html" class=on>Materials List</a><a href="delivery.html">Delivery & Order</a><a href="about.html">About Us</a><a href="contact.html">Contact</a><a class="cta" href="tel:0708311526" data-nl="1">Call 0708311526</a></nav></div></header>
-<section class="pagehero" style="--bg:url(images/rebar.jpg)"><div class="wrap rv"><h1>Build your materials list</h1><p>Tick the materials you need, choose sizes, brands or colours, set quantities and tap ORDER NOW! Prices are shown for each item and delivery is free countrywide.</p></div></section><section class="sec" style="padding-bottom:140px"><div class="wrap" style="max-width:860px"><input id="q" type="search" placeholder="Search materials (e.g. cement, mabati, tank)"><div class="chips" id="chips"></div><div id="list"></div></div></section>
-<div id="tray"><div class="wrap"><b><span id="n">0</span> selected</b><input id="nm" placeholder="Your name (optional)"><input id="lc" placeholder="Delivery location (optional)"><b id="tot"></b><button class="btn wa" id="send">ORDER NOW!</button></div></div>
+<button id="mb" aria-label="Menu">&#9776;</button><nav><a href="index.html">Home</a><a href="materials.html" class=on>Materials List</a><a href="delivery.html">Delivery & Order</a><a href="about.html">About Us</a><a href="contact.html">Contact</a><a class="cta" href="tel:0733492499" data-nl="1">Call 0733492499</a></nav></div></header>
+<section class="pagehero" style="--bg:url(images/rebar.jpg)"><div class="wrap rv"><h1>Our materials &amp; prices</h1><p>Browse by category, tap any photo to view it full screen, choose your options and the price updates automatically. Add items to your order and checkout in a minute. Delivery is free countrywide.</p></div></section>
+<section class="sec" style="padding-bottom:140px"><div class="pw"><div class="perks"><div><b>&#10003;</b> Free delivery countrywide</div><div><b>&#10003;</b> Wholesale prices</div><div><b>&#10003;</b> Quality, trusted brands</div><div><b>&#10003;</b> Orders confirmed on WhatsApp</div></div>
+<input id="q" type="search" placeholder="Search materials (e.g. cement, mabati, tank, wire)"><div class="chips" id="chips"></div><div id="list"></div></div></section>
+<div id="tray"><div class="wrap"><b><span id="n">0</span> selected</b><b id="tot"></b><button class="btn wa" id="go">CHECKOUT &rarr;</button></div></div>
+<div id="lb"><button aria-label="Close">&times;</button><img alt=""><p></p></div>
+<div id="co" hidden><div class="cow"><div class="bc"><a href="index.html" data-nl="1">Home</a> &rsaquo; <a href="#" id="bc">Cart</a> &rsaquo; Checkout</div><button class="back" id="bk" type="button">&larr; Back to Cart</button><h1>Checkout</h1>
+<div class="stp"><span class="on" id="s1"><i></i>1 Your Details</span><hr><span id="s2"><i></i>2 Review Order</span></div>
+<div class="sum" id="sm"><h3>Order Summary</h3><div id="ls"></div><div class="r"><span id="ic">Items</span><b id="it1"></b></div><div class="r"><span>Delivery</span><b>Free countrywide</b></div><div class="r tt"><span>Estimated total</span><b id="gt"></b></div></div>
+<form id="fm" novalidate><h3>Delivery Details</h3>
+<label>Full Name</label><input name="Full Name" placeholder="e.g. Jane Wanjiku" autocomplete="name">
+<label>Phone Number</label><input name="Phone Number" type="tel" placeholder="e.g. 0712 345 678" autocomplete="tel">
+<label>Email Address (optional)</label><input name="Email Address (optional)" type="email" placeholder="e.g. jane@email.com" autocomplete="email">
+<label>Delivery Address</label><input name="Delivery Address" placeholder="Estate, street, town/city">
+<label>County / Town</label><input name="County / Town" placeholder="e.g. Nairobi">
+<label>Order Notes (optional)</label><textarea name="Order Notes (optional)" rows="4" placeholder="Delivery instructions or questions"></textarea>
+<button class="cbtn" type="submit">Continue to Review &rarr;</button></form>
+<div id="rev" hidden><h3>Review your order</h3><div class="dt" id="dt"></div><div class="sum"><div id="rl"></div><div class="r tt"><span>Estimated total</span><b id="rt"></b></div></div><p class="catd">Your order opens in WhatsApp so our team can confirm it. Delivery is free countrywide.</p><button class="cbtn wa" id="send" type="button">ORDER NOW!</button><button class="cbtn ghost" id="ed" type="button">&larr; Edit details</button></div>
+</div></div>
 <footer><div class="wrap"><div class="grid"><div><span class="fl"><img src="images/logo.jpg" alt="Mwananchi Supplies Limited"></span><p>Quality Building Materials for a Better Tomorrow.</p></div>
 <div><h3>Pages</h3><a href="index.html">Home</a><a href="materials.html">Materials List</a><a href="delivery.html">Delivery & Order</a><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
-<div><h3>Contact</h3><a href="tel:0708311526" data-nl="1">Call: 0708311526</a><a href="https://wa.me/254101200510" target="_blank" data-nl="1">WhatsApp: 0101200510</a><a href="tel:0116756350" data-nl="1">Call: 0116 756 350</a><a>Always open</a><a class="fbk" href="https://www.facebook.com/share/1DtynQbxaV/" target="_blank" rel="noopener" data-nl="1" aria-label="Facebook"><span><svg viewBox="0 0 24 24"><path fill="#1877F2" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></span>Follow us on Facebook</a></div></div>
+<div><h3>Contact</h3><a href="tel:0733492499" data-nl="1">Call: 0733492499</a><a href="https://wa.me/254745448377" target="_blank" data-nl="1">WhatsApp: 0745448377</a><a>Always open</a><a class="fbk" href="https://www.facebook.com/share/1DtynQbxaV/" target="_blank" rel="noopener" data-nl="1" aria-label="Facebook"><span><svg viewBox="0 0 24 24"><path fill="#1877F2" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></span>Follow us on Facebook</a></div></div>
 <p class="copy">&copy; 2026 Mwananchi Supplies Limited. All rights reserved.</p></div></footer>
-<div id="waf"><div id="pop"><button aria-label="Close">&times;</button><img src="images/logo.jpg" alt="Mwananchi Supplies Limited"><p>Ready to order? Chat with us on WhatsApp.</p><a class="btn wa" style="padding:9px 18px" href="https://wa.me/254101200510?text=Hello%20Mwananchi%20Supplies%20Limited%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" data-nl="1">ORDER NOW!</a></div>
-<a id="wa" href="https://wa.me/254101200510?text=Hello%20Mwananchi%20Supplies%20Limited" target="_blank" aria-label="WhatsApp" data-nl="1"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.800L3 29l6.600-2c1.900 1.100 4 1.700 6.400 1.700 7.200 0 13-5.700 13-12.800S23.200 3 16 3zm6.500 18c-.3.800-1.600 1.500-2.200 1.600-.6.100-1.300.1-2.100-.1-.5-.2-1.100-.4-1.900-.7-3.300-1.400-5.500-4.700-5.600-4.900-.2-.2-1.400-1.800-1.400-3.400s.9-2.400 1.200-2.800c.3-.3.600-.4.800-.4h.6c.2 0 .5-.1.700.5l1 2.400c.1.200.1.400 0 .6l-.4.600-.5.600c-.2.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.200 1 2.200 1.400 2.500 1.500.3.200.5.100.7-.1l1-1.200c.2-.3.500-.2.700-.1l2.300 1.100c.3.100.5.200.5.400.1.100.1.800-.2 1.500z"/></svg></a></div>
+<div id="waf"><div id="pop"><button aria-label="Close">&times;</button><img src="images/logo.jpg" alt="Mwananchi Supplies Limited"><p>Ready to order? Chat with us on WhatsApp.</p><a class="btn wa" style="padding:9px 18px" href="https://wa.me/254745448377?text=Hello%20Mwananchi%20Supplies%20Limited%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" data-nl="1">ORDER NOW!</a></div>
+<a id="wa" href="https://wa.me/254745448377?text=Hello%20Mwananchi%20Supplies%20Limited" target="_blank" aria-label="WhatsApp" data-nl="1"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.800L3 29l6.600-2c1.900 1.100 4 1.700 6.400 1.700 7.200 0 13-5.700 13-12.800S23.200 3 16 3zm6.500 18c-.3.800-1.600 1.500-2.200 1.600-.6.100-1.300.1-2.100-.1-.5-.2-1.100-.4-1.900-.7-3.300-1.400-5.500-4.700-5.600-4.900-.2-.2-1.400-1.800-1.400-3.400s.9-2.400 1.200-2.800c.3-.3.600-.4.800-.4h.6c.2 0 .5-.1.700.5l1 2.400c.1.200.1.400 0 .6l-.4.600-.5.600c-.2.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.200 1 2.200 1.400 2.500 1.500.3.200.5.100.7-.1l1-1.200c.2-.3.500-.2.700-.1l2.300 1.100c.3.100.5.200.5.400.1.100.1.800-.2 1.500z"/></svg></a></div>
 <div id="ld"><div class="lc"><video src="assets/loader.mp4" muted playsinline preload="auto"></video><i class="pb"><b></b></i><p>Loading, please wait</p></div></div>
 <script src="assets/app.js"></script><script>const COL=["Red","Blue","Brown","Green","Charcoal","Galvanized"],LEN=["2m","2.5m","3m","3.5m","4m","Custom"],
 mab=(n,img,a,b)=>["Roofing",n,img,[["Colour",COL],["Length",LEN]],{l:"Gauge",v:[["Gauge 30",a],["Gauge 28",b]]}],
 til=(n,v)=>["Tiles",n,"tiles",[],{l:"Size",u:"per carton",v:v.map(x=>[x[0]+" · "+x[2]+" m²",x[1]])}],
 stl=(n,img,v)=>["Steel",n,img,[],{l:"Size",w:1,v:v}];
+const CAPS=["500L","1,000L","1,500L","2,000L","2,500L","3,000L","4,000L","5,000L","6,000L","8,000L","10,000L"],
+TK={"TopTank":[4800,8500,10500,13500,15500,17500,22500,29500,33500,42500,59500],"Roto":[3450,6500,7490,10500,null,14500,18500,24500,27500,32500,45500],"Kentank":[4800,8000,10500,13500,16500,19500,27500,32000,39500,55000,65000],"Jumbo":[5000,9500,12500,16000,19000,22000,30000,35000,42000,58000,70000],"Techno":[4700,8700,11500,14500,17500,20000,26500,31500,37500,52000,63500],"Mamba":[5000,9000,12000,15500,18000,21000,28000,33000,40000,55000,66000],"Royal Tank":[6000,13000,16500,20000,23000,26500,34000,40000,47000,64000,78000],"Vectus":[6500,14000,18000,22000,25000,28000,36000,42000,50000,68000,82000]},BR=Object.keys(TK);
 const IT=[
 mab("Box Profile Mabati","mabati-box",397,440),
 mab("Dumuza Mabati","mabati-corrugated",296,305),
@@ -31,14 +49,16 @@ mab("Zee Tile Mabati","mabati-stone",490,520),
 ["Roofing","Mabati Rejects (limited quantities)","mabati-box",[],{l:"Type",u:"per metre",v:[["Ordinary Reject",150],["Box Profile Reject",200],["Colored Corrugated Reject",200],["Tile Profile Reject",250]]}],
 ["Roofing","Stone-Coated Roofing Sheets","mabati-stone",[["Colour",["Charcoal","Red","Green","Brown"]]]],
 ["Roofing","Ridge Caps & Roofing Accessories","mabati-box",[["Type",["Ridge cap","Valley","Flashing","Roofing nails","Gutters"]]]],
-["Water Tanks","Water Tank","tanks",[],{l:"Capacity",v:[["1,000L",4500],["2,000L",10500],["3,000L",14500],["4,000L",18500],["5,000L",24500],["6,000L",27500],["8,000L",32500],["10,000L",45500],["16,000L",98500],["20,000L",147500],["24,000L",192500]]}],
-["Cement","Cement (50kg bag)","cement",[]],
+["Water Tanks","Water Tank","tanks-brands",[],{tk:1}],
+["Cement","Cement (50kg bag)","cement-brands",[],{l:"Brand & type",u:"per 50kg bag",v:[["Simba Cement 32.5R",650],["Simba Cement 42.5N",850],["Bamburi Fundi (Masonry)",670],["Bamburi Tembo 32.5N",680],["Bamburi Nguvu 32.5R",720],["Bamburi Powermax 42.5N",950],["Blue Triangle (General Purpose)",640],["Nyumba Cement (General Purpose)",640],["Savannah Cement 32.5R",640],["Rhino Cement (General Purpose)",640]]}],
 stl("Steel Bars (D)","rebar",[["D8",450],["D10",600],["D12",900],["D16",1050],["D20",2500],["D25",4800],["D32",8500]]),
 stl("Round Bars (R)","rebar",[["R6",150],["R8",550],["R10",750],["R12",900],["R16",1450]]),
 stl("Y Bars","rebar",[["Y8",430],["Y10",650],["Y12",800],["Y16",1020],["Y20",2300],["Y25",3600],["Y32",4500]]),
-["Steel","Binding Wire","rebar",[],{w:1,v:[["Binding wire",2200]]}],
 ["Steel","Steel Hollow Sections (Box Tubes)","rebar",[["Shape",["Square","Rectangular"]],["Size",["1\"x1\"","2\"x2\"","2\"x1\"","3\"x2\"","4\"x2\""]]]],
-["Steel","Wire Mesh","mesh",[["Type",["Welded wire mesh","Welded mesh roll","Chain link","Hexagonal (poultry)","Reinforcement (BRC)","Expanded mesh"]]]],
+["Steel","Wire Mesh","mesh",[["Type",["Welded wire mesh","Welded mesh roll","Hexagonal (poultry)","Reinforcement (BRC)","Expanded mesh"]]]],
+["Fencing & Wire","Barbed Wire","barbed-wire",[],{l:"Roll size",v:[["Full roll",4100],["240m roll",3200],["610m roll",4000]]}],
+["Fencing & Wire","Chainlink Wire","chainlink",[],{l:"Height",v:[["4 feet",2000],["5 feet",2300],["6 feet",2800],["7 feet",3300],["8 feet",3900]]}],
+["Fencing & Wire","Binding Wire","rebar",[],{l:"Type",w:1,v:[["Binding wire",2200]]}],
 ["Timber","Timber","timber",[["Size",["2x2","2x3","2x4","3x2","4x2","4x4","6x1","8x1"]],["Length",["12ft","14ft","16ft"]]]],
 ["Aggregates","Sand","sand",[["Type",["Building sand (washed)","River sand (coarse)","Red sand (plastering)","Fine sand (concrete)"]],["Unit",["Lorry","Half lorry","Tonne"]]]],
 ["Aggregates","Ballast (Crushed Stone)","ballast",[["Size",["1/2\"","3/4\"","Mixed"]],["Unit",["Lorry","Half lorry","Tonne"]]]],
@@ -57,29 +77,66 @@ til("Porcelain Tiles",[["30 x 60 (Wall)",1600,"1.50"],["40 x 40 (Floor)",1900,"1
 til("Mosaic Tiles",[["30 x 30 (Wall/Floor)",1000,"1.00"],["30 x 60 (Wall)",1300,"1.50"],["40 x 40 (Floor)",1600,"1.44"]]),
 til("Wood Look Tiles",[["15 x 60 (Floor)",1100,"1.08"],["20 x 120 (Floor)",1800,"1.44"],["30 x 120 (Floor)",2200,"1.44"]]),
 til("Other Tiles",[["Anti-Slip 30 x 30",1500,"1.44"],["Decorative 30 x 30",1400,"1.44"],["Outdoor/Parking 40 x 40",1800,"1.44"],["Granite Look 60 x 60",2800,"1.44"]])];
-const K=n=>'KSh '+n.toLocaleString('en-KE');
+const CD={"Roofing":"Durable mabati, tile-profile and stone-coated sheets in many colours and gauges.","Water Tanks":"Pick your brand and capacity, the price updates automatically.","Cement":"Pick your brand, the price per 50kg bag updates automatically.","Steel":"Reinforcement bars, hollow sections and mesh at wholesale prices.","Fencing & Wire":"Barbed wire, chainlink and binding wire for fences and construction.","Timber":"Treated timber cut to standard sizes.","Aggregates":"Sand, ballast and stones delivered by the lorry or tonne.","Paints":"Trusted paint brands plus all the accessories.","Plumbing":"Pipes, fittings, valves and taps for every job.","Hardware":"Nails and aluminium profiles.","Tiles":"Floor, wall and decorative tiles. Prices are per carton."};
+const CP={"Water Tank":"Strong, UV-protected tanks from 8 leading brands, 500L to 10,000L.","Cement (50kg bag)":"Fresh 50kg bags from leading Kenyan cement makers.","Barbed Wire":"Galvanized barbed wire for secure fencing. Choose your roll size.","Chainlink Wire":"Galvanized chainlink fencing, 4 to 8 feet high.","Binding Wire":"Soft annealed wire for tying reinforcement bars.","Steel Bars (D)":"Deformed bars for slabs, beams and columns.","Round Bars (R)":"Plain round bars for stirrups and light work.","Y Bars":"High-yield ribbed bars for strong structures.","Timber":"Seasoned timber, ready for roofing and framing.","Sand":"Clean sand delivered by the lorry or tonne.","Ballast (Crushed Stone)":"Crushed stone for concrete and foundations.","Wire Mesh":"Reinforcement and fencing mesh in many types."};
+const CAT_CP={"Roofing":"Quality roofing, available in several finishes.","Tiles":"Priced per carton, with coverage in m².","Plumbing":"Reliable plumbing supplies in all sizes.","Paints":"Choose your brand, type and size.","Hardware":"Everyday hardware, in stock.","Aggregates":"Delivered to your site.","Steel":"Wholesale steel for builders.","Timber":"Quality timber.","Water Tanks":"","Cement":"","Fencing & Wire":""};
+const K=n=>'KSh '+n.toLocaleString('en-KE'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const L=$('#list'),cats=[...new Set(IT.map(i=>i[0]))];let cur=new URLSearchParams(location.search).get('cat')||'All';
-function ptag(p){if(!p)return'';const a=p.v.map(x=>x[1]),lo=Math.min(...a);
- return'<small class="pl"><b>'+(a.length>1?'From ':'')+K(lo)+'</b>'+(p.u?' '+p.u:'')+(p.w?' <em>Wholesale</em>':'')+'</small>'}
+const sel=(l,arr,c)=>`<div><small>${l}</small><select class="${c||''}"><option value="">Select</option>${arr.map((v,k)=>`<option value="${k}">${v}</option>`).join('')}</select></div>`;
+function lo(p){const a=p.tk?[].concat(...Object.values(TK)).filter(Boolean):p.v.map(x=>x[1]);return Math.min(...a)}
 $('#chips').innerHTML=['All',...cats].map(c=>`<button class="chip" data-c="${c}">${c}</button>`).join('');
-function draw(){const q=$('#q').value.toLowerCase();$$('.chip').forEach(c=>c.classList.toggle('on',c.dataset.c===cur));
- L.querySelectorAll('.it').forEach(e=>{const i=IT[e.dataset.i];e.hidden=!((cur==='All'||i[0]===cur)&&i[1].toLowerCase().includes(q))});
- L.querySelectorAll('.cat').forEach(h=>{h.hidden=!L.querySelector(`.it[data-cat="${h.dataset.c}"]:not([hidden])`)})}
-L.innerHTML=cats.map(c=>`<div class="cat" data-c="${c}">${c}</div>`+IT.map((x,i)=>{if(x[0]!==c)return'';const p=x[4],pv=p&&p.v.length>1;
- return`<div class="it" data-i="${i}" data-cat="${c}"><img loading="lazy" src="images/${x[2]}.jpg" alt=""><label><input type="checkbox"><span>${x[1]}${ptag(p)}</span></label><div class="opts">${pv?`<div><small>${p.l}</small><select class="pv"><option value="">Select</option>${p.v.map((v,k)=>`<option value="${k}">${v[0]} · ${K(v[1])}</option>`).join('')}</select></div>`:''}${x[3].map(o=>`<div><small>${o[0]}</small><select><option value="">Select</option>${o[1].map(v=>`<option>${v}</option>`).join('')}</select></div>`).join('')}<div><small>Quantity${p&&p.u?' ('+p.u.replace('per ','')+'s)':''}</small><input type="number" min="1" value="1"></div></div></div>`}).join('')).join('');
-function unit(e){const x=IT[e.dataset.i],p=x[4];if(!p)return null;const s=e.querySelector('.pv');
- if(!s)return{t:p.v[0][0],v:p.v[0][1]};return s.value===''?null:{t:p.v[s.value][0],v:p.v[s.value][1]}}
-function upd(){const s=$$('.it.sel');let t=0;s.forEach(e=>{const u=unit(e);if(u)t+=u.v*(+e.querySelector('input[type=number]').value||0)});
- $('#n').textContent=s.length;$('#tot').textContent=t?'Est. '+K(t):'';$('#tray').classList.toggle('show',s.length>0);$('#waf').classList.toggle('up',s.length>0)}
-L.addEventListener('change',e=>{const it=e.target.closest('.it');if(e.target.type==='checkbox')it.classList.toggle('sel',e.target.checked);upd()});
-L.addEventListener('input',e=>{if(e.target.type==='number')upd()});
-$('#chips').onclick=e=>{if(e.target.dataset.c){cur=e.target.dataset.c;draw()}};$('#q').oninput=draw;draw();
-$('#send').onclick=()=>{const s=$$('.it.sel');if(!s.length)return;let t='Hello Mwananchi Supplies Limited, I would like to place an order for the following materials:\n\n',g=0;
- s.forEach((e,k)=>{const x=IT[e.dataset.i],p=x[4],u=unit(e),q=+e.querySelector('input[type=number]').value||1,
- o=[...e.querySelectorAll('select:not(.pv)')].map((d,j)=>d.value?x[3][j][0]+': '+d.value:'').filter(Boolean);
- if(p&&p.l&&u&&e.querySelector('.pv'))o.unshift(p.l+': '+u.t);
- t+=(k+1)+'. '+x[1]+(o.length?' ('+o.join(', ')+')':'')+' - Qty: '+q+(u?' @ '+K(u.v)+' = '+K(u.v*q):'')+'\n';if(u)g+=u.v*q});
- if(g)t+='\nEstimated total: '+K(g);t+='\nDelivery: free countrywide';
- const nm=$('#nm').value;if(nm)t+='\nName: '+nm;const lc=$('#lc').value;if(lc)t+='\nDelivery location: '+lc;
- load(()=>window.open(wa(t),'_blank'),1300)};
-</script></body></html>
+L.innerHTML=cats.map(c=>`<section class="cs" data-c="${c}"><div class="cat">${c}</div><p class="catd">${CD[c]||''}</p><div class="pg">`+IT.map((x,i)=>{if(x[0]!==c)return'';const p=x[4];
+ const po=p?(p.tk?sel('Brand',BR,'tb')+sel('Capacity',CAPS,'tc'):(p.v.length>1?sel(p.l,p.v.map(v=>v[0]+' · '+K(v[1])),'pv'):'')):'';
+ return`<div class="pc" data-i="${i}" data-cat="${c}"><div class="im" data-z="${x[2]}" data-n="${esc(x[1])}"><img loading="lazy" src="images/${x[2]}.jpg" alt="${esc(x[1])}"><span class="zm">&#128269; View</span></div><div class="bd"><h3>${x[1]}</h3><p class="cp">${CP[x[1]]||CAT_CP[c]||''}</p><div class="pr"></div><div class="po">${po}${x[3].map((o,j)=>sel(o[0],o[1],'o')).join('')}<div><small>Quantity${p&&p.u?' ('+p.u.replace('per ','')+'s)':''}</small><input type="number" class="qt" min="1" value="1"></div></div><button class="add" type="button">Add to order</button></div></div>`}).join('')+`</div></section>`).join('');
+// price for a card: {t,v} | {na:1} | null
+function unit(e){const x=IT[e.dataset.i],p=x[4];if(!p)return null;
+ if(p.tk){const b=e.querySelector('.tb').value,c=e.querySelector('.tc').value;if(b===''||c==='')return null;const v=TK[BR[b]][c];return v==null?{na:1}:{t:BR[b]+', '+CAPS[c],v:v}}
+ const s=e.querySelector('.pv');if(!s)return{t:p.v[0][0],v:p.v[0][1],one:1};return s.value===''?null:{t:p.v[s.value][0],v:p.v[s.value][1]}}
+const qty=e=>Math.max(1,+e.querySelector('.qt').value||1);
+function show(e){const x=IT[e.dataset.i],p=x[4],u=unit(e),pr=e.querySelector('.pr');pr.classList.remove('err');
+ if(!p){pr.innerHTML='Price on request via WhatsApp';return}
+ if(u&&u.na){pr.innerHTML='Not available in this size';return}
+ if(u){const q=qty(e);pr.innerHTML='<b>'+K(u.v)+'</b>'+(p.u?' '+p.u:' each')+(p.w?' <em>Wholesale</em>':'')+(q>1?'<br>Total: <b>'+K(u.v*q)+'</b>':'')}
+ else pr.innerHTML=(p.tk?'Choose brand &amp; capacity':'<b>From '+K(lo(p))+'</b>'+(p.u?' '+p.u:''))}
+function drawAll(){const q=$('#q').value.toLowerCase();$$('.chip').forEach(c=>c.classList.toggle('on',c.dataset.c===cur));
+ $$('.pc').forEach(e=>{const i=IT[e.dataset.i];e.hidden=!((cur==='All'||i[0]===cur)&&i[1].toLowerCase().includes(q))});
+ $$('.cs').forEach(h=>{h.hidden=!h.querySelector('.pc:not([hidden])')})}
+function lines(){return $$('.pc.sel').map(e=>{const x=IT[e.dataset.i],p=x[4],u=unit(e),q=qty(e);
+ const o=[...e.querySelectorAll('select.o')].map((d,j)=>d.value!==''?x[3][j][0]+': '+x[3][j][1][d.value]:'').filter(Boolean);
+ if(u&&!u.na&&!u.one)o.unshift(p.tk?u.t:p.l+': '+u.t);
+ return{e,x,u:u&&!u.na?u:null,q,o:o.join(', '),img:x[2],tot:u&&!u.na?u.v*q:0}})}
+function upd(){const ls=lines(),t=ls.reduce((a,l)=>a+l.tot,0);$('#n').textContent=ls.length;$('#tot').textContent=t?'Est. '+K(t):'';
+ $('#tray').classList.toggle('show',ls.length>0);$('#waf').classList.toggle('up',ls.length>0)}
+$$('.pc').forEach(show);
+L.addEventListener('change',e=>{const c=e.target.closest('.pc');if(c){show(c);upd()}});
+L.addEventListener('input',e=>{const c=e.target.closest('.pc');if(c&&e.target.type==='number'){show(c);upd()}});
+L.addEventListener('click',e=>{const c=e.target.closest('.pc');if(!c)return;
+ if(e.target.closest('.im')){const z=e.target.closest('.im');$('#lb img').src='images/'+z.dataset.z+'.jpg';$('#lb img').alt=z.dataset.n;$('#lb p').textContent=z.dataset.n;$('#lb').classList.add('on');return}
+ if(e.target.classList.contains('add')){const on=!c.classList.contains('sel');
+  if(on&&IT[c.dataset.i][4]&&!unit(c)){const pr=c.querySelector('.pr');pr.classList.add('err');pr.textContent='Please choose your options first';return}
+  if(on&&unit(c)&&unit(c).na){return}
+  c.classList.toggle('sel',on);e.target.textContent=on?'Added ✓ (tap to remove)':'Add to order';upd()}});
+const lb=$('#lb');lb.onclick=()=>lb.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.remove('on');closeCo()}});
+$('#chips').onclick=e=>{if(e.target.dataset.c){cur=e.target.dataset.c;drawAll()}};$('#q').oninput=drawAll;drawAll();
+// ---- checkout ----
+const co=$('#co'),fm=$('#fm'),rev=$('#rev');let LS=[];
+function openCo(){LS=lines();const miss=LS.find(l=>IT[l.e.dataset.i][4]&&!l.u);if(miss){miss.e.scrollIntoView({block:'center'});const pr=miss.e.querySelector('.pr');pr.classList.add('err');pr.textContent='Please choose your options first';return}
+ $('#ls').innerHTML=LS.map(l=>`<div class="ln"><img src="images/${l.img}.jpg" alt=""><div>${esc(l.x[1])}<small>${esc(l.o)}${l.o?' · ':''}Qty ${l.q}${l.u?' · '+K(l.u.v)+' each':''}</small></div><b>${l.u?K(l.tot):'On request'}</b></div>`).join('');
+ const t=LS.reduce((a,l)=>a+l.tot,0);$('#ic').textContent='Items ('+LS.length+')';$('#it1').textContent=t?K(t):'-';$('#gt').textContent=t?K(t):'To be confirmed';
+ step(1);co.hidden=false;co.scrollTop=0;document.body.style.overflow='hidden'}
+function closeCo(){co.hidden=true;document.body.style.overflow=''}
+function step(n){fm.hidden=n!==1;$('#sm').hidden=n!==1;rev.hidden=n!==2;$('#s1').classList.toggle('on',n===1);$('#s2').classList.toggle('on',n===2);co.scrollTop=0}
+$('#go').onclick=openCo;$('#bk').onclick=$('#bc').onclick=e=>{e.preventDefault();closeCo()};
+const F=n=>fm.elements[n].value.trim();
+fm.onsubmit=e=>{e.preventDefault();let ok=1;['Full Name','Phone Number','Delivery Address','County / Town'].forEach(n=>{const b=!F(n);fm.elements[n].classList.toggle('bad',b);if(b)ok=0});if(!ok)return;
+ const t=LS.reduce((a,l)=>a+l.tot,0);
+ $('#dt').innerHTML=['Full Name','Phone Number','Email Address (optional)','Delivery Address','County / Town','Order Notes (optional)'].filter(n=>F(n)).map(n=>'<b>'+n.replace(' (optional)','')+':</b> '+esc(F(n))).join('<br>');
+ $('#rl').innerHTML=$('#ls').innerHTML;$('#rt').textContent=t?K(t):'To be confirmed';step(2)};
+$('#ed').onclick=()=>step(1);
+$('#send').onclick=()=>{const t=LS.reduce((a,l)=>a+l.tot,0);let m='Hello Mwananchi Supplies Limited, I would like to place an order:\n\n';
+ LS.forEach((l,k)=>{m+=(k+1)+'. '+l.x[1]+(l.o?' ('+l.o+')':'')+' - Qty: '+l.q+(l.u?' @ '+K(l.u.v)+' = '+K(l.tot):'')+'\n'});
+ if(t)m+='\nEstimated total: '+K(t);m+='\nDelivery: free countrywide\n\nDELIVERY DETAILS\nName: '+F('Full Name')+'\nPhone: '+F('Phone Number');
+ if(F('Email Address (optional)'))m+='\nEmail: '+F('Email Address (optional)');m+='\nAddress: '+F('Delivery Address')+'\nCounty/Town: '+F('County / Town');
+ if(F('Order Notes (optional)'))m+='\nNotes: '+F('Order Notes (optional)');
+ load(()=>window.open(wa(m),'_blank'),1300)};
+</script><script src="assets/effects.js"></script></body></html>
