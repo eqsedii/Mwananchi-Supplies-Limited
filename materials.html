@@ -19,59 +19,7 @@
 <label>Phone Number</label><input name="Phone Number" type="tel" placeholder="e.g. 0712 345 678" autocomplete="tel">
 <label>Email Address (optional)</label><input name="Email Address (optional)" type="email" placeholder="e.g. jane@email.com" autocomplete="email">
 <label>Delivery Address</label><input name="Delivery Address" placeholder="Estate, street, town/city">
-<label>County</label>
-<select name="County" required>
-    <option value="">Select your county</option>
-    <option value="Baringo">Baringo</option>
-    <option value="Bomet">Bomet</option>
-    <option value="Bungoma">Bungoma</option>
-    <option value="Busia">Busia</option>
-    <option value="Elgeyo-Marakwet">Elgeyo-Marakwet</option>
-    <option value="Embu">Embu</option>
-    <option value="Garissa">Garissa</option>
-    <option value="Homa Bay">Homa Bay</option>
-    <option value="Isiolo">Isiolo</option>
-    <option value="Kajiado">Kajiado</option>
-    <option value="Kakamega">Kakamega</option>
-    <option value="Kericho">Kericho</option>
-    <option value="Kiambu">Kiambu</option>
-    <option value="Kilifi">Kilifi</option>
-    <option value="Kirinyaga">Kirinyaga</option>
-    <option value="Kisii">Kisii</option>
-    <option value="Kisumu">Kisumu</option>
-    <option value="Kitui">Kitui</option>
-    <option value="Kwale">Kwale</option>
-    <option value="Laikipia">Laikipia</option>
-    <option value="Lamu">Lamu</option>
-    <option value="Machakos">Machakos</option>
-    <option value="Makueni">Makueni</option>
-    <option value="Mandera">Mandera</option>
-    <option value="Marsabit">Marsabit</option>
-    <option value="Meru">Meru</option>
-    <option value="Migori">Migori</option>
-    <option value="Mombasa">Mombasa</option>
-    <option value="Murang'a">Murang'a</option>
-    <option value="Nairobi">Nairobi</option>
-    <option value="Nakuru">Nakuru</option>
-    <option value="Nandi">Nandi</option>
-    <option value="Narok">Narok</option>
-    <option value="Nyamira">Nyamira</option>
-    <option value="Nyandarua">Nyandarua</option>
-    <option value="Nyeri">Nyeri</option>
-    <option value="Samburu">Samburu</option>
-    <option value="Siaya">Siaya</option>
-    <option value="Taita-Taveta">Taita-Taveta</option>
-    <option value="Tana River">Tana River</option>
-    <option value="Tharaka-Nithi">Tharaka-Nithi</option>
-    <option value="Trans Nzoia">Trans Nzoia</option>
-    <option value="Turkana">Turkana</option>
-    <option value="Uasin Gishu">Uasin Gishu</option>
-    <option value="Vihiga">Vihiga</option>
-    <option value="Wajir">Wajir</option>
-    <option value="West Pokot">West Pokot</option>
-</select>
- <label>Date of Order</label>
-<input type="date" name="Date of Order" required>
+<label>County / Town</label><input name="County / Town" placeholder="e.g. Nairobi">
 <label>Order Notes (optional)</label><textarea name="Order Notes (optional)" rows="4" placeholder="Delivery instructions or questions"></textarea>
 <button class="cbtn" type="submit">Continue to Review &rarr;</button></form>
 <div id="rev" hidden><h3>Review your order</h3><div class="dt" id="dt"></div><div class="sum"><div id="rl"></div><div class="r tt"><span>Estimated total</span><b id="rt"></b></div></div><p class="catd">Your order opens in WhatsApp so our team can confirm it. Delivery is free countrywide.</p><button class="cbtn wa" id="send" type="button">ORDER NOW!</button><button class="cbtn ghost" id="ed" type="button">&larr; Edit details</button></div>
@@ -120,9 +68,6 @@ stl("Y Bars","rebar",[["Y8",430],["Y10",650],["Y12",800],["Y16",1020],["Y20",230
 ["Plumbing","Pipes","plumbing",[["Type",["PVC","PPR","HDPE"]],["Size",["1/2\"","3/4\"","1\"","1 1/2\"","2\"","4\""]]]],
 ["Plumbing","Fittings & Valves","plumbing",[["Type",["PVC fittings","PPR fittings","Ball valve","Gate valve","Check valve"]],["Size",["1/2\"","3/4\"","1\"","1 1/2\"","2\""]]]],
 ["Plumbing","Taps, Drainage & Accessories","plumbing",[["Type",["Kitchen tap","Basin tap","Shower mixer","Floor drain","Flexible hose","PVC cement / primer","PTFE tape","Plumbing tools"]]]],
-["Toiletry","Frencia Two-Piece Toilet Sets","toilet-frencia",[]],
-["Toiletry","Square & Round Two-Piece Toilets","toilet-square",[]],
-["Toiletry","Classic White Two-Piece Toilets","toilet-classic",[]],
 ["Hardware","Nails","nails",[["Type",["Common","Galvanized","Ring shank","Concrete","Roofing","Finishing","Brad"]],["Size",["1\"","2\"","3\"","4\"","5\"","6\""]],["Pack",["1kg","5kg","25kg"]]]],
 ["Hardware","Aluminium Profiles","aluminium",[["Profile",["Angle","Channel","Square tube","Flat bar"]]]],
 til("Twyford Tiles",[["30 x 60 (Wall)",1350,"1.50"],["40 x 40 (Floor)",1500,"1.44"],["60 x 60 (Floor)",2200,"1.44"],["60 x 120 (Floor)",2500,"1.44"]]),
@@ -132,9 +77,9 @@ til("Porcelain Tiles",[["30 x 60 (Wall)",1600,"1.50"],["40 x 40 (Floor)",1900,"1
 til("Mosaic Tiles",[["30 x 30 (Wall/Floor)",1000,"1.00"],["30 x 60 (Wall)",1300,"1.50"],["40 x 40 (Floor)",1600,"1.44"]]),
 til("Wood Look Tiles",[["15 x 60 (Floor)",1100,"1.08"],["20 x 120 (Floor)",1800,"1.44"],["30 x 120 (Floor)",2200,"1.44"]]),
 til("Other Tiles",[["Anti-Slip 30 x 30",1500,"1.44"],["Decorative 30 x 30",1400,"1.44"],["Outdoor/Parking 40 x 40",1800,"1.44"],["Granite Look 60 x 60",2800,"1.44"]])];
-const CD={"Toiletry":"Toilet suites in several designs. Prices are confirmed on WhatsApp.","Roofing":"Durable mabati, tile-profile and stone-coated sheets in many colours and gauges.","Water Tanks":"Pick your brand and capacity, the price updates automatically.","Cement":"Pick your brand, the price per 50kg bag updates automatically.","Steel":"Reinforcement bars, hollow sections and mesh at wholesale prices.","Fencing & Wire":"Barbed wire, chainlink and binding wire for fences and construction.","Timber":"Treated timber cut to standard sizes.","Aggregates":"Sand, ballast and stones delivered by the lorry or tonne.","Paints":"Trusted paint brands plus all the accessories.","Plumbing":"Pipes, fittings, valves and taps for every job.","Hardware":"Nails and aluminium profiles.","Tiles":"Floor, wall and decorative tiles. Prices are per carton."};
-const CP={"Frencia Two-Piece Toilet Sets":"Frencia white ceramic toilet suites with cistern and seat cover, in three styles.","Square & Round Two-Piece Toilets":"White ceramic toilets with cistern and seat cover, in square and rounded designs.","Classic White Two-Piece Toilets":"Classic white two-piece toilets in a wide range of designs.","Water Tank":"Strong, UV-protected tanks from 8 leading brands, 500L to 10,000L.","Cement (50kg bag)":"Fresh 50kg bags from leading Kenyan cement makers.","Barbed Wire":"Galvanized barbed wire for secure fencing. Choose your roll size.","Chainlink Wire":"Galvanized chainlink fencing, 4 to 8 feet high.","Binding Wire":"Soft annealed wire for tying reinforcement bars.","Steel Bars (D)":"Deformed bars for slabs, beams and columns.","Round Bars (R)":"Plain round bars for stirrups and light work.","Y Bars":"High-yield ribbed bars for strong structures.","Timber":"Seasoned timber, ready for roofing and framing.","Sand":"Clean sand delivered by the lorry or tonne.","Ballast (Crushed Stone)":"Crushed stone for concrete and foundations.","Wire Mesh":"Reinforcement and fencing mesh in many types."};
-const CAT_CP={"Toiletry":"Price confirmed on WhatsApp.","Roofing":"Quality roofing, available in several finishes.","Tiles":"Priced per carton, with coverage in m².","Plumbing":"Reliable plumbing supplies in all sizes.","Paints":"Choose your brand, type and size.","Hardware":"Everyday hardware, in stock.","Aggregates":"Delivered to your site.","Steel":"Wholesale steel for builders.","Timber":"Quality timber.","Water Tanks":"","Cement":"","Fencing & Wire":""};
+const CD={"Roofing":"Durable mabati, tile-profile and stone-coated sheets in many colours and gauges.","Water Tanks":"Pick your brand and capacity, the price updates automatically.","Cement":"Pick your brand, the price per 50kg bag updates automatically.","Steel":"Reinforcement bars, hollow sections and mesh at wholesale prices.","Fencing & Wire":"Barbed wire, chainlink and binding wire for fences and construction.","Timber":"Treated timber cut to standard sizes.","Aggregates":"Sand, ballast and stones delivered by the lorry or tonne.","Paints":"Trusted paint brands plus all the accessories.","Plumbing":"Pipes, fittings, valves and taps for every job.","Hardware":"Nails and aluminium profiles.","Tiles":"Floor, wall and decorative tiles. Prices are per carton."};
+const CP={"Water Tank":"Strong, UV-protected tanks from 8 leading brands, 500L to 10,000L.","Cement (50kg bag)":"Fresh 50kg bags from leading Kenyan cement makers.","Barbed Wire":"Galvanized barbed wire for secure fencing. Choose your roll size.","Chainlink Wire":"Galvanized chainlink fencing, 4 to 8 feet high.","Binding Wire":"Soft annealed wire for tying reinforcement bars.","Steel Bars (D)":"Deformed bars for slabs, beams and columns.","Round Bars (R)":"Plain round bars for stirrups and light work.","Y Bars":"High-yield ribbed bars for strong structures.","Timber":"Seasoned timber, ready for roofing and framing.","Sand":"Clean sand delivered by the lorry or tonne.","Ballast (Crushed Stone)":"Crushed stone for concrete and foundations.","Wire Mesh":"Reinforcement and fencing mesh in many types."};
+const CAT_CP={"Roofing":"Quality roofing, available in several finishes.","Tiles":"Priced per carton, with coverage in m².","Plumbing":"Reliable plumbing supplies in all sizes.","Paints":"Choose your brand, type and size.","Hardware":"Everyday hardware, in stock.","Aggregates":"Delivered to your site.","Steel":"Wholesale steel for builders.","Timber":"Quality timber.","Water Tanks":"","Cement":"","Fencing & Wire":""};
 const K=n=>'KSh '+n.toLocaleString('en-KE'),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const L=$('#list'),cats=[...new Set(IT.map(i=>i[0]))];let cur=new URLSearchParams(location.search).get('cat')||'All';
 const sel=(l,arr,c)=>`<div><small>${l}</small><select class="${c||''}"><option value="">Select</option>${arr.map((v,k)=>`<option value="${k}">${v}</option>`).join('')}</select></div>`;
@@ -149,7 +94,7 @@ function unit(e){const x=IT[e.dataset.i],p=x[4];if(!p)return null;
  const s=e.querySelector('.pv');if(!s)return{t:p.v[0][0],v:p.v[0][1],one:1};return s.value===''?null:{t:p.v[s.value][0],v:p.v[s.value][1]}}
 const qty=e=>Math.max(1,+e.querySelector('.qt').value||1);
 function show(e){const x=IT[e.dataset.i],p=x[4],u=unit(e),pr=e.querySelector('.pr');pr.classList.remove('err');
- if(!p){pr.innerHTML='Price confirmed on WhatsApp';return}
+ if(!p){pr.innerHTML='Price on request via WhatsApp';return}
  if(u&&u.na){pr.innerHTML='Not available in this size';return}
  if(u){const q=qty(e);pr.innerHTML='<b>'+K(u.v)+'</b>'+(p.u?' '+p.u:' each')+(p.w?' <em>Wholesale</em>':'')+(q>1?'<br>Total: <b>'+K(u.v*q)+'</b>':'')}
  else pr.innerHTML=(p.tk?'Choose brand &amp; capacity':'<b>From '+K(lo(p))+'</b>'+(p.u?' '+p.u:''))}
