@@ -19,9 +19,61 @@
 <label>Phone Number</label><input name="Phone Number" type="tel" placeholder="e.g. 0712 345 678" autocomplete="tel">
 <label>Email Address (optional)</label><input name="Email Address (optional)" type="email" placeholder="e.g. jane@email.com" autocomplete="email">
 <label>Delivery Address</label><input name="Delivery Address" placeholder="Estate, street, town/city">
-<label>County / Town</label><input name="County / Town" placeholder="e.g. Nairobi">
+<label>County</label>
+<select name="County" required>
+    <option value="">Select your county</option>
+    <option value="Baringo">Baringo</option>
+    <option value="Bomet">Bomet</option>
+    <option value="Bungoma">Bungoma</option>
+    <option value="Busia">Busia</option>
+    <option value="Elgeyo-Marakwet">Elgeyo-Marakwet</option>
+    <option value="Embu">Embu</option>
+    <option value="Garissa">Garissa</option>
+    <option value="Homa Bay">Homa Bay</option>
+    <option value="Isiolo">Isiolo</option>
+    <option value="Kajiado">Kajiado</option>
+    <option value="Kakamega">Kakamega</option>
+    <option value="Kericho">Kericho</option>
+    <option value="Kiambu">Kiambu</option>
+    <option value="Kilifi">Kilifi</option>
+    <option value="Kirinyaga">Kirinyaga</option>
+    <option value="Kisii">Kisii</option>
+    <option value="Kisumu">Kisumu</option>
+    <option value="Kitui">Kitui</option>
+    <option value="Kwale">Kwale</option>
+    <option value="Laikipia">Laikipia</option>
+    <option value="Lamu">Lamu</option>
+    <option value="Machakos">Machakos</option>
+    <option value="Makueni">Makueni</option>
+    <option value="Mandera">Mandera</option>
+    <option value="Marsabit">Marsabit</option>
+    <option value="Meru">Meru</option>
+    <option value="Migori">Migori</option>
+    <option value="Mombasa">Mombasa</option>
+    <option value="Murang'a">Murang'a</option>
+    <option value="Nairobi">Nairobi</option>
+    <option value="Nakuru">Nakuru</option>
+    <option value="Nandi">Nandi</option>
+    <option value="Narok">Narok</option>
+    <option value="Nyamira">Nyamira</option>
+    <option value="Nyandarua">Nyandarua</option>
+    <option value="Nyeri">Nyeri</option>
+    <option value="Samburu">Samburu</option>
+    <option value="Siaya">Siaya</option>
+    <option value="Taita-Taveta">Taita-Taveta</option>
+    <option value="Tana River">Tana River</option>
+    <option value="Tharaka-Nithi">Tharaka-Nithi</option>
+    <option value="Trans Nzoia">Trans Nzoia</option>
+    <option value="Turkana">Turkana</option>
+    <option value="Uasin Gishu">Uasin Gishu</option>
+    <option value="Vihiga">Vihiga</option>
+    <option value="Wajir">Wajir</option>
+    <option value="West Pokot">West Pokot</option>
+</select>
+ <label>Date of Order</label>
+<input type="date" name="Date of Order" required>
 <label>Order Notes (optional)</label><textarea name="Order Notes (optional)" rows="4" placeholder="Delivery instructions or questions"></textarea>
-<button class="cbtn" type="submit">Continue to Review &rarr;</button></form>
+<button class="cbtn" type="submit">Proceed to ORDER! &rarr;</button></form>
 <div id="rev" hidden><h3>Review your order</h3><div class="dt" id="dt"></div><div class="sum"><div id="rl"></div><div class="r tt"><span>Estimated total</span><b id="rt"></b></div></div><p class="catd">Your order opens in WhatsApp so our team can confirm it. Delivery is free countrywide.</p><button class="cbtn wa" id="send" type="button">ORDER NOW!</button><button class="cbtn ghost" id="ed" type="button">&larr; Edit details</button></div>
 </div></div>
 <footer><div class="wrap"><div class="grid"><div><span class="fl"><img src="images/logo.jpg" alt="Mwananchi Supplies Limited"></span><p>Quality Building Materials for a Better Tomorrow.</p></div>
