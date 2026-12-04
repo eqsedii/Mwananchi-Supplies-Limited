@@ -1,0 +1,88 @@
+/* ===== Mwananchi Supplies: motion & life ===== */
+
+/* ---- hero ---- */
+.hero{--hx:72%;--hy:40%}
+.hero:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--hx) var(--hy),rgba(245,112,22,.22),transparent 62%)}
+.hero:after{content:"";position:absolute;inset:-20% -10% auto auto;width:520px;height:520px;border-radius:50%;z-index:0;pointer-events:none;background:radial-gradient(circle,rgba(245,112,22,.28),transparent 65%);filter:blur(20px);animation:orb 11s ease-in-out infinite alternate}
+@keyframes orb{to{transform:translate(-90px,70px) scale(1.2)}}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(.7em) rotateX(-50deg);transform-origin:50% 100%;animation:wi .9s cubic-bezier(.2,.9,.3,1.1) forwards;animation-delay:calc(.15s + var(--i)*.12s)}
+@keyframes wi{to{opacity:1;transform:none}}
+.hero h1 .w:last-child{background:linear-gradient(100deg,#f57016 20%,#ffd0a8 45%,#f57016 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:wi .9s cubic-bezier(.2,.9,.3,1.1) forwards,gs 4s linear 1.4s infinite;animation-delay:calc(.15s + var(--i)*.12s),1.4s}
+@keyframes gs{to{background-position:-220% 0}}
+.hero .rv.l p,.hero .row{animation:fu .9s .7s both}.hero .row{animation-delay:.95s}
+@keyframes fu{from{opacity:0;transform:translateY(18px)}}
+
+/* ---- category ribbon ---- */
+.mq{background:var(--or);color:#fff;overflow:hidden;white-space:nowrap;padding:13px 0;position:relative;z-index:2;box-shadow:0 8px 24px rgba(245,112,22,.3)}
+.mt{display:inline-flex;gap:26px;align-items:center;animation:mq 34s linear infinite;will-change:transform}
+.mq:hover .mt{animation-play-state:paused}
+.mt span{font:700 1.25rem 'Barlow Condensed',sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.mt i{font-style:normal;opacity:.7;font-size:.9rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---- section headings ---- */
+.sec h2.rv:after{content:"";display:block;height:4px;width:0;background:var(--or);border-radius:4px;margin-top:10px;transition:width .9s cubic-bezier(.2,.9,.3,1) .35s}
+.sec h2.rv.in:after{width:70px}
+.band h2.rv:after{margin-inline:auto}
+
+/* ---- category cards ---- */
+.cats{grid-template-columns:repeat(3,1fr);counter-reset:c;perspective:1200px}
+.cats .card{counter-increment:c;--rx:0deg;--ry:0deg;--ty:0px;--mx:50%;--my:50%}
+.cats .card.rv{transform:translateY(46px) scale(.92)}
+.cats .card.rv.in{transform:none}
+.cats .card:before{content:counter(c,decimal-leading-zero);position:absolute;top:12px;left:12px;z-index:3;font:700 1.05rem 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:#fff;background:var(--navy);padding:3px 11px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.25);transition:background .3s,transform .3s}
+.cats .card:hover:before{background:var(--or);transform:scale(1.1) rotate(-4deg)}
+.card:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.35),transparent 60%)}
+.card:hover:after{opacity:1}
+.card.tl,.cats .card.rv.in.tl{transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--ty));transition:transform .18s ease-out,box-shadow .3s;transition-delay:0s;will-change:transform}
+.card.tl:hover{--ty:-8px}
+.card h3{position:relative;display:inline-block}
+.card h3:after{content:"";position:absolute;left:0;bottom:-3px;height:3px;width:0;background:var(--or);border-radius:3px;transition:width .35s}
+.card:hover h3:after{width:100%}
+.card .go{transition:transform .3s,letter-spacing .3s}
+.card:hover .go{transform:translateX(8px);letter-spacing:.03em}
+
+/* ---- buttons: shine + ripple ---- */
+.btn,.cbtn,.pc .add{position:relative;overflow:hidden}
+.btn:before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);pointer-events:none}
+.btn:hover:before{animation:shn .75s}
+@keyframes shn{to{left:140%}}
+.rp{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rp .65s ease-out forwards;pointer-events:none}
+@keyframes rp{to{transform:scale(1);opacity:0}}
+.hero .btn.wa,.band .btn{animation:bp 2.6s ease-in-out infinite}
+@keyframes bp{0%,100%{box-shadow:0 0 0 0 rgba(245,112,22,.0)}50%{box-shadow:0 0 0 12px rgba(245,112,22,.18)}}
+.hero .btn.wa{animation-name:bw}
+@keyframes bw{0%,100%{box-shadow:0 0 0 0 rgba(31,168,85,0)}50%{box-shadow:0 0 0 12px rgba(31,168,85,.25)}}
+.btn:hover{animation-play-state:paused}
+
+/* ---- why choose / steps ---- */
+.rv .ticks li{opacity:0;transform:translateX(-18px);transition:opacity .6s,transform .6s}
+.rv.in .ticks li{opacity:1;transform:none}
+.rv.in .ticks li:nth-child(1){transition-delay:.25s}.rv.in .ticks li:nth-child(2){transition-delay:.4s}.rv.in .ticks li:nth-child(3){transition-delay:.55s}
+.rv.in .ticks li:nth-child(4){transition-delay:.7s}.rv.in .ticks li:nth-child(5){transition-delay:.85s}.rv.in .ticks li:nth-child(6){transition-delay:1s}
+.ticks li:hover:before{animation:pop .5s}
+@keyframes pop{50%{transform:scale(1.35) rotate(12deg)}}
+.split img{will-change:translate}
+.steps div:before{display:inline-block;transform:scale(0) rotate(-40deg);transition:transform .7s cubic-bezier(.3,1.7,.5,1) .35s}
+.steps div.in:before{transform:none}
+.steps div{transition:opacity .8s,transform .8s,box-shadow .3s,border-color .3s}
+.steps div:hover{transform:translateY(-8px);box-shadow:0 16px 34px rgba(11,45,107,.18)}
+
+/* ---- closing band ---- */
+.band{position:relative;overflow:hidden;background:linear-gradient(120deg,var(--navy),#14459f 50%,var(--navy));background-size:220% 220%;animation:bg 12s ease-in-out infinite}
+.band:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.045) 0 22px,transparent 22px 56px);animation:st 6s linear infinite;pointer-events:none}
+.band .wrap{position:relative}
+@keyframes bg{50%{background-position:100% 100%}}@keyframes st{to{background-position:112px 0}}
+
+/* ---- misc ---- */
+header .nav>a:first-child img{transition:transform .4s}header .nav>a:first-child:hover img{transform:rotate(-3deg) scale(1.06)}
+footer a{transition:color .2s,transform .2s}footer a:not(.fbk):hover{transform:translateX(5px)}
+.pagehero h1{animation:fu .8s both}.pagehero p{animation:fu .8s .2s both}
+
+@media(max-width:860px){.cats{grid-template-columns:repeat(2,1fr);gap:14px}}
+@media(max-width:560px){.cats .card img{height:128px}.cats .card div{padding:12px 13px}.cats .card h3{font-size:1.2rem}.cats .card p{font-size:.84rem}.cats .card .go{font-size:.9rem}
+.cats .card:last-child:nth-child(odd){grid-column:1/-1}.mt span{font-size:1.05rem}}
+@media(hover:none){.card.tl{transform:none!important}}
+@media(prefers-reduced-motion:reduce){.hero h1 .w{opacity:1;transform:none}.rv .ticks li{opacity:1;transform:none}.steps div:before{transform:none}.cats .card.rv{transform:none}#fx{display:none}.mt{animation:none}.hero .rv.l p,.hero .row{opacity:1}}

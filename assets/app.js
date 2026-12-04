@@ -26,3 +26,10 @@ pop.querySelector('button').onclick=()=>{pop.classList.remove('show');try{sessio
 $$('form[data-wa]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const d=new FormData(f);
  let t='Hello Mwananchi Supplies Limited, '+f.dataset.wa+'\n';d.forEach((v,k)=>{if(v)t+=k+': '+v+'\n'});
  load(()=>window.open(wa(t),'_blank'),1300)});
+
+// random "made an order" toasts
+(function(){const P="Kelvin Otieno, Kisumu|Brenda Wanjiru, Nakuru|Dennis Kiplangat, Eldoret|Sharon Muthoni, Nyeri|Victor Ouma, Kakamega|Cynthia Akinyi, Kisumu|Mark Mwangi, Thika|Doreen Chebet, Kericho|Brian Karanja, Nairobi|Lucy Wambui, Kiambu|Evans Onyango, Homa Bay|Stella Jepkoech, Eldoret|Michael Njoroge, Nakuru|Caroline Auma, Busia|Ian Kiptoo, Kitale|Nancy Muli, Machakos|Paul Kamau, Murang'a|Agnes Nyambura, Nyeri|Robert Odhiambo, Siaya|Faith Naliaka, Bungoma|Martin Mutua, Machakos|Daisy Wairimu, Nairobi|Collins Kipchirchir, Bomet|Janet Achieng, Kisumu|Eric Maina, Nyeri|Mercy Wambua, Kitui|Samuel Kiplimo, Eldoret|Irene Wangari, Kiambu|George Ochieng, Siaya|Rita Chepkoech, Kericho|Allan Muriuki, Embu|Naomi Atieno, Kisii|Joseph Njuguna, Nakuru|Hilda Jepchirchir, Kapsabet|Daniel Musyoka, Kitui|Susan Njeri, Murang'a|Edwin Omondi, Homa Bay|Beatrice Wekesa, Bungoma|Tony Kariuki, Thika|Purity Chepkirui, Nakuru|Fredrick Ouma, Kisumu|Joyce Mutheu, Machakos|Isaac Kibet, Bomet|Miriam Wanjala, Kakamega|Anthony Ndegwa, Nairobi|Lilian Adhiambo, Kisii|Peter Kiprono, Kericho|Esther Muthoni, Embu|Caleb Mwende, Kitui|Ruth Anyango, Busia".split('|'),t=document.createElement('div');t.id='ot';document.body.appendChild(t);
+const go=()=>{const p=P[Math.floor(Math.random()*P.length)].split(', ');
+ t.innerHTML='<span class="av">'+p[0].split(' ').map(w=>w[0]).slice(0,2).join('')+'</span><div><b>'+p[0]+'</b><small>'+p[1]+'</small><em>&#10003; MADE AN ORDER</em></div>';
+ t.classList.add('show');setTimeout(()=>t.classList.remove('show'),5000);setTimeout(go,12000+Math.random()*28000)};
+setTimeout(go,7000+Math.random()*8000)})();
