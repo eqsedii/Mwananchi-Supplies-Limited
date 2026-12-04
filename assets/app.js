@@ -6,7 +6,12 @@ function load(go){ld.style.setProperty('--d',(lv.duration||2)+'s');ld.classList.
  const fin=()=>{if(d)return;d=1;lv.onended=null;go();setTimeout(()=>{ld.classList.remove('on');lv.pause()},900)};
  lv.onended=fin;lv.play().catch(()=>{});setTimeout(fin,((lv.duration||4)+.6)*1000)}
 window.load=load;
-document.addEventListener('click',e=>{const a=e.target.closest('a.btn,nav a,.card,button.btn[data-load]');if(!a||a.dataset.nl)return;
+// in-page buttons (add to order, checkout, filters, back/edit...): play loader, then run the button's own action
+document.addEventListener('click',e=>{const b=e.target.closest('.add,.chip,.cbtn,.back,#go,#ed,button.btn');
+ if(!b)return;if(b._ok){b._ok=0;return}
+ if(b.id==='send'||b.closest('form[data-wa]'))return;
+ e.preventDefault();e.stopImmediatePropagation();load(()=>{b._ok=1;b.click()},0)},true);
+document.addEventListener('click',e=>{const a=e.target.closest('a.btn,nav a,.card,button.btn[data-load],#wa,a.fbk');if(!a)return;
  const h=a.getAttribute('href');if(h&&(h[0]==='#'||a.target==='_blank'&&0))return;
  if(h){e.preventDefault();load(()=>{a.target==='_blank'?window.open(h,'_blank'):location.href=h},1300)}});
 addEventListener('pageshow',()=>ld.classList.remove('on'));
