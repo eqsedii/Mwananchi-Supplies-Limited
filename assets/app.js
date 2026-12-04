@@ -1,4 +1,4 @@
-const WA='254101200510',$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const WA='254745448377',$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 // loader video on button taps
 const ld=$('#ld'),lv=ld.querySelector('video');
