@@ -3,18 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
   <title>Site Unavailable</title>
   <style>
-    body { font-family: Arial, sans-serif; display: flex; align-items: center;
-           justify-content: center; height: 100vh; margin: 0; background: #f4f4f4;
-           text-align: center; color: #333; }
-    h1 { font-size: 1.5rem; }
+    :root {
+      --bg1: #f6d9c4;
+      --bg2: #e9b7d6;
+      --bg3: #b9a6f0;
+      --ink: #2b2140;
+      --accent: #4a6df0;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: linear-gradient(120deg, var(--bg1), var(--bg2), var(--bg3), var(--bg1));
+      background-size: 300% 300%;
+      animation: drift 14s ease infinite;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    @keyframes drift {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    main { max-width: 520px; }
+    .gif {
+      width: min(260px, 60vw);
+      height: auto;
+      border-radius: 50%;
+      animation: float 3.5s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-12px); }
+    }
+    h1 {
+      font-size: clamp(1.6rem, 6vw, 2.4rem);
+      margin: 20px 0 8px;
+      line-height: 1.15;
+    }
+    .typed {
+      display: inline-block;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 3px solid var(--accent);
+      max-width: 100%;
+      animation: type 2.6s steps(30, end) 0.4s both, blink 0.8s step-end infinite;
+      font-size: clamp(1.05rem, 4.5vw, 1.4rem);
+      color: var(--accent);
+      font-weight: bold;
+    }
+    @keyframes type  { from { width: 0; } to { width: 21ch; } }
+    @keyframes blink { 50% { border-color: transparent; } }
+    p { margin: 12px 0 0; font-size: 1rem; }
+    @media (prefers-reduced-motion: reduce) {
+      body, .gif, .typed { animation: none; }
+      .typed { width: auto; border-right: 0; }
+    }
   </style>
 </head>
 <body>
-  <div>
+  <main>
+    <img class="gif" src="/notice.gif" alt="Cartoon character looking at a phone">
     <h1>This site is currently unavailable</h1>
-    <p>Kindly reach out to the Developer on WhatsApp or Call.</p>
-  </div>
+    <span class="typed">Kindly contact the developer</span>
+    <p>Please reach out to the developer for assistance.</p>
+  </main>
 </body>
 </html>
